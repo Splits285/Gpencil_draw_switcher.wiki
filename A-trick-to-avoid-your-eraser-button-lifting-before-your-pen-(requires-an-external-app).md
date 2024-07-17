@@ -6,7 +6,7 @@ Set up XMBC with at least 2 available layers in the general settings, then...
  ![Choose_Application17-07-2024_02 24 17AM_430x398x](https://github.com/user-attachments/assets/074fb3f1-fe3c-4432-a4d7-2746d78410ed)
 
 
-### Set up layers like so (with however long MS delay you feel comfortable with, [use this site to get a feel for how long milliseconds are](https://clock.zone/))
+### Set up layers 1 & 2 like so (with however long MS delay you feel comfortable with, [use this site to get a feel for how long milliseconds are](https://clock.zone/))
 ![XBMCSettinghs](https://github.com/user-attachments/assets/f14a707f-c161-492c-b931-66abe7a0b2e9)
   ![X-Mouse_Button_Control](https://github.com/user-attachments/assets/d0a0afb9-fdf7-40f6-be6a-58b0ae6b7b0b)
 
