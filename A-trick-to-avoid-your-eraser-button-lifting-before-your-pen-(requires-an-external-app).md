@@ -1,4 +1,4 @@
-It's awfully inconvenient for the switcher to randomly turn into a pseudo-toggle mode when you make the (not even really) mistake of releasing the button earlier than lifting the pen, so I set up a configuration to delay my mouse buttons' release (the mouse button I use for the switcher) in an app for windows called XMouseButtonControl. It's ridiculous the lengths to which this addon has pushed me, but I was using this program before anyway, and it's a really good one, so here goes:
+It's awfully inconvenient for the switcher to randomly turn into a pseudo-toggle mode when you make the (not even really) mistake of releasing the button earlier than lifting the pen, so I set up a configuration to delay my mouse buttons' release (the mouse button I use for the switcher) in an app for windows called [XMouseButtonControl](https://www.highrez.co.uk/downloads/xmousebuttoncontrol.htm). It's ridiculous the lengths to which this addon has pushed me, but I was using this program before anyway, and it's a really good one, so here goes:
 
 Set up XMBC with at least 2 available layers in the general settings, then...
 
