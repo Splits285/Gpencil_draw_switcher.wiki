@@ -7,7 +7,8 @@ Set up XMBC with at least 2 available layers in the general settings, then...
 
 
 ### Set up layers like so (with however long MS delay you feel comfortable with, [use this site to get a feel for how long milliseconds are](https://clock.zone/))
- ![X-Mouse_Button_Control](https://github.com/user-attachments/assets/a924ff31-6990-4349-80ad-b1a2260da3cb)  ![X-Mouse_Button_Control](https://github.com/user-attachments/assets/9b8fd337-e288-41a9-9407-cd762235dbb2)
+![XBMCSettinghs](https://github.com/user-attachments/assets/f14a707f-c161-492c-b931-66abe7a0b2e9)
+  ![X-Mouse_Button_Control](https://github.com/user-attachments/assets/d0a0afb9-fdf7-40f6-be6a-58b0ae6b7b0b)
 
 ### and make sure this option is enabled in your XMBC advanced settings.
 
